@@ -117,7 +117,7 @@ Create or update `.streamlit/secrets.toml`:
 ```toml
 [tmdb]
 api_key = "YOUR_TMDB_API_KEY"
-```
+`
 
 Replace `YOUR_TMDB_API_KEY` with your own TMDB API key. Never commit this file or expose your API key publicly.
 
