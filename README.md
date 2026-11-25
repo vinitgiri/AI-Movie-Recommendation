@@ -125,7 +125,7 @@ If TMDB configuration is optional in your current setup, the application may sti
 
 ### 5. Run the Application
 
-```bash
+
 python -m streamlit run app.py
 
 Open the local URL shown in the terminal, usually:
