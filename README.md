@@ -17,7 +17,6 @@ The project integrates the MovieLens dataset with TMDB API to display movie post
 - 🎞️ **Movie Posters & Metadata** — Uses TMDB API for movie images and additional information.
 - 🔍 **Movie Discovery** — Browse and explore available movies.
 - 📊 **Model Evaluation** — Supports metrics such as RMSE, MAE, Precision@K and Recall@K.
-- 🖥️ **Interactive Web Interface** — Built with Streamlit.
 
 ## 🛠️ Tech Stack
 
