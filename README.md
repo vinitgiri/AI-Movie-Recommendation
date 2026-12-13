@@ -173,8 +173,8 @@ Actual performance values should be added after running the evaluation on your c
 
 This project is intended for educational and research purposes. Movie information and images may be provided through TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.
 
-## 👨‍💻 Author
-
+Author
+vinit giri
 **Vinit Kumar Giri**
 
 - GitHub: [@vinitgiri](https://github.com/vinitgiri)
